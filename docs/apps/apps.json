@@ -1,34 +1,37 @@
-[
-  {
-    "title": "Amuse: Music Player",
-    "subtitle": "iOS, iPadOS",
-    "description": "Rediscover the pure joy of your personal music collection with Amuse, the ultimate local music player crafted with passion for true music enthusiasts. No subscriptions, no ads—just your music, your way.",
-    "image": "images/amuse.png",
-    "link": "https://apps.apple.com/us/app/amuse-music-reimagined/id1610874968",
-    "privacy": "amuse"
-  },
-  {
-    "title": "Bolt: Network Speed Test",
-    "subtitle": "MacOS",
-    "description": "Bolt is a fast and beautifully simple tool designed to measure your internet performance without unnecessary complexity. Built with 100% native code, it delivers accurate results while remaining extremely lightweight and efficient.",
-    "image": "images/bolt.png",
-    "link": "https://apps.apple.com/us/app/bolt-network-speed-test/id6760240650",
-    "privacy": "bolt"
-  },
-  {
-    "title": "KeeperMate",
-    "subtitle": "iOS",
-    "description": "A delightful space for your links. Save and revisit your favorite URLs in a clean, calm interface designed to feel effortless every time you use it. No clutter, no distractions, just a smooth and simple way to keep everything you care about close at hand.",
-    "image": "images/keepermate.png",
-    "link": "https://apps.apple.com/us/app/keepermate/id6744548918",
-    "privacy": "keepermate"
-  },
-  {
-    "title": "Chroma: Palette Manager",
-    "subtitle": "MacOS",
-    "description": "Unleash your creativity with Chroma—the ultimate tool for creating stunning color combinations in seconds. Whether you're a designer, developer, or artist, Chroma provides an intuitive and powerful toolset to craft beautiful palettes effortlessly.",
-    "image": "images/chroma.png",
-    "link": "https://apps.apple.com/app/chroma-palette-generator/id6469060893",
-    "privacy": "chroma"
-  }
-]
+{
+  "developerSeedId": "1610874968",
+  "apps": [
+    {
+      "id": "1610874968",
+      "title": "Amuse: Music Player",
+      "category": "Music",
+      "platforms": ["iOS", "iPadOS"],
+      "description": "A beautiful local music player for your personal collection.",
+      "link": "https://apps.apple.com/us/app/amuse-music-reimagined/id1610874968"
+    },
+    {
+      "id": "6760240650",
+      "title": "Bolt: Network Speed Test",
+      "category": "Utilities",
+      "platforms": ["macOS"],
+      "description": "A fast, native internet speed test for Mac.",
+      "link": "https://apps.apple.com/us/app/bolt-network-speed-test/id6760240650"
+    },
+    {
+      "id": "6744548918",
+      "title": "KeeperMate",
+      "category": "Productivity",
+      "platforms": ["iOS"],
+      "description": "Save and revisit your favorite links without the clutter.",
+      "link": "https://apps.apple.com/us/app/keepermate/id6744548918"
+    },
+    {
+      "id": "6469060893",
+      "title": "Chroma: Palette Manager",
+      "category": "Developer Tools",
+      "platforms": ["macOS", "iOS", "iPadOS"],
+      "description": "Create and manage beautiful color palettes in seconds.",
+      "link": "https://apps.apple.com/app/chroma-palette-generator/id6469060893"
+    }
+  ]
+}
