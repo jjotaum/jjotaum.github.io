@@ -60,14 +60,16 @@ document.addEventListener("DOMContentLoaded", () => {
       const formattedDate = formatDate(post.date);
 
       li.innerHTML = `
-        <h2><a class="entry-title" href="post.html?post=${post.filename}">${post.title}</a></h2>
-        <small>${formattedDate} · ${readTime}</small>
-        <p>${preview}</p>
-        ${
-          post.tags?.length
-            ? `<div class="tag-list">${post.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}</div>`
-            : ""
-        }
+        <a class="blog-entry-link" href="post.html?post=${post.filename}">
+          <h2>${post.title}</h2>
+          <small>${formattedDate} · ${readTime}</small>
+          <p>${preview}</p>
+          ${
+            post.tags?.length
+              ? `<div class="tag-list">${post.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}</div>`
+              : ""
+          }
+        </a>
       `;
       postList.appendChild(li);
     });
